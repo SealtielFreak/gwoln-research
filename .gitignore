@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor lock files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.~lock.*
+
+# Figures (keep .svg, ignore rasterized .png in figures/)
+figures/*.png
+
+# LaTeX intermediate build files (keep .tex, .pdf, .docx)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
