@@ -1,0 +1,14 @@
+# ILSMGWO: ablación exploratoria de una variante de GWO con planificación de potencia y memoria de éxitos bajo distintas particiones del presupuesto
+
+## Resumen
+
+ILSMGWO, variante no publicada del Grey Wolf Optimizer (GWO) con selección codiciosa, mueve el coeficiente $C$ fuera del valor absoluto, planifica $a$ con una ley de potencias de exponente $\ln(t+1)$ y añade una memoria de éxitos de un multiplicador de paso. Es un estudio exploratorio y *post hoc*, sin novedad algorítmica reclamada. Comparamos ILSMGWO, GWO y las 5 <!-- L:design:ablation-variants --> variantes de ablación en desplazadas, CEC2014, math e ingeniería, con 50,000 <!-- L:design:nfe --> evaluaciones, 10 <!-- L:design:profiles --> particiones épocas × población y 30 <!-- L:design:trials --> corridas pareadas. Como conteo sobre todos los D y perfiles (no una prueba), ILSMGWO frente a GWO suma 431/90/139 <!-- L:wtl-sum:main:shifted:all --> pruebas (victorias/empates/derrotas) en desplazadas <!-- C:C-23 --> y 676/532/292 <!-- L:wtl-sum:main:cec:all --> en CEC2014 <!-- C:C-24 -->; en math sin desplazar pierde con el óptimo en el origen (87/443/590 <!-- L:wtl-sum:main:origin:all -->) y gana fuera de él (304/97/139 <!-- L:wtl-sum:main:off-origin:all -->) <!-- C:C-05 -->. ILSM-noMem gana más pruebas de las que pierde frente a GWO en desplazadas con horizontes cortos e intermedios en todos los D (D = 10: 30/3/0 <!-- L:wtl-grp:schedule_only:shifted:10D:corto --> y 44/0/0 <!-- L:wtl-grp:schedule_only:shifted:10D:interm -->); con horizontes largos, mixto con D = 10 (16/5/12 <!-- L:wtl-grp:schedule_only:shifted:10D:largo -->) y desfavorable con D = 120 (8/3/22 <!-- L:wtl-grp:schedule_only:shifted:120D:largo -->) <!-- C:C-51 -->. Con E = 5000 y D = 50 en desplazadas, la memoria gana 10/1/0 <!-- L:wtl:memory_total:shifted:50D:5000x10 --> pruebas a la variante sin ella <!-- C:C-17 -->. Wilcoxon pareado con Holm, α = 0.05 <!-- L:design:alpha -->; grupos y sumas son conteos descriptivos. A nivel suite, la diferencia con GWO es significativa en solo 2 <!-- L:sl-sig:cec --> de 50 <!-- L:sl-cells:cec --> celdas de CEC2014 y en ninguna de las 60 <!-- L:sl-cells:math --> de math ni de desplazadas (60 <!-- L:sl-cells:shifted -->) <!-- C:C-27 -->. Los resultados valen para este diseño y no permiten concluir frente al estado del arte.
+
+**Palabras clave:** metaheurísticas, optimización continua, Grey Wolf Optimizer, estudio de ablación, memoria de éxitos, presupuesto fijo de evaluaciones
+
+<!--
+CLAIMS USADOS: C-17, C-23, C-24, C-27, C-51. (C-30, Friedman por celda, se quitó del resumen por el límite de 250 palabras; sigue en §5.)
+PENDIENTES CREADOS: ninguno. C-51 ya está etiquetado en §5.4.1 (integración).
+Gate 6 (R-02, R-03, R-07, R-12, R-23): la frase 1 describe el diseño (sin C-02); sin novedad algorítmica; "gana más pruebas de las que pierde"; ablación como GWO y 5 variantes con ILSM-full = ILSMGWO.
+PROPUESTAS DE NUEVOS CLAIMS: ninguna.
+-->

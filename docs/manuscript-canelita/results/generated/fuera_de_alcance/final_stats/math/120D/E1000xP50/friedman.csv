@@ -1,0 +1,7 @@
+algorithm,average_rank
+ILSMGWO,2.453125
+GWO,2.625
+ILSM-lin,2.96875
+ILSM-noUpd,3.78125
+ILSM-noMem,3.953125
+ILSM-lin-noMem,5.21875

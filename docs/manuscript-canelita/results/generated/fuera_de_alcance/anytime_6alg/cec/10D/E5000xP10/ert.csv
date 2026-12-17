@@ -1,0 +1,541 @@
+problem,algorithm,target,runs,successes,success_rate,ert
+CEC14_F10: Shifted Schwefel’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F10: Shifted Schwefel’s Function_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F11: Shifted and Rotated Schwefel’s Function_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,GWO,0.1,30,1,0.03333333333333333,1499460.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,GWO,10.0,30,30,1.0,12.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin,10.0,30,30,1.0,12.333333333333334
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin-noMem,0.1,30,1,0.03333333333333333,1462940.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-lin-noMem,10.0,30,30,1.0,12.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noMem,0.1,30,1,0.03333333333333333,1452130.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noMem,10.0,30,30,1.0,12.0
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSM-noUpd,10.0,30,30,1.0,11.666666666666666
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F12: Shifted and Rotated Katsuura Function_10D,ILSMGWO,10.0,30,30,1.0,11.666666666666666
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,GWO,0.1,30,2,0.06666666666666667,747365.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,GWO,10.0,30,30,1.0,10.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin,10.0,30,30,1.0,10.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-lin-noMem,10.0,30,30,1.0,10.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noMem,10.0,30,30,1.0,10.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noUpd,0.1,30,1,0.03333333333333333,1454320.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSM-noUpd,10.0,30,30,1.0,10.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSMGWO,0.1,30,1,0.03333333333333333,1450920.0
+CEC14_F13: Shifted and Rotated HappyCat Function_10D,ILSMGWO,10.0,30,30,1.0,10.0
+CEC14_F14: Shifted and Rotated HGBat Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,GWO,0.1,30,4,0.13333333333333333,373790.0
+CEC14_F14: Shifted and Rotated HGBat Function_10D,GWO,10.0,30,30,1.0,120.33333333333333
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin,10.0,30,30,1.0,144.66666666666666
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-lin-noMem,10.0,30,30,1.0,128.33333333333334
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noMem,10.0,30,30,1.0,126.0
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSM-noUpd,10.0,30,30,1.0,316.0
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F14: Shifted and Rotated HGBat Function_10D,ILSMGWO,10.0,30,30,1.0,139.66666666666666
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,GWO,10.0,30,30,1.0,622.0
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin,10.0,30,28,0.9333333333333333,4205.357142857143
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-lin-noMem,10.0,30,10,0.3333333333333333,100168.0
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noMem,10.0,30,11,0.36666666666666664,86552.72727272728
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSM-noUpd,10.0,30,17,0.5666666666666667,38798.23529411765
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F15: Shifted and Rotated Expanded Griewank’s plus Rosenbrock’s Function_10D,ILSMGWO,10.0,30,25,0.8333333333333334,11599.6
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,GWO,10.0,30,30,1.0,10.0
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin,10.0,30,30,1.0,10.0
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-lin-noMem,10.0,30,30,1.0,10.0
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noMem,10.0,30,30,1.0,10.0
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSM-noUpd,10.0,30,30,1.0,10.0
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F16: Shifted and Rotated Expanded Scaffer’s F6 Function_10D,ILSMGWO,10.0,30,30,1.0,10.0
+CEC14_F17: Hybrid Function 1_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F17: Hybrid Function 1_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin,10.0,30,2,0.06666666666666667,701400.0
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F18: Hybrid Function 2_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,GWO,10.0,30,20,0.6666666666666666,68357.5
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin,10.0,30,14,0.4666666666666667,57632.142857142855
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-lin-noMem,10.0,30,9,0.3,117312.22222222222
+CEC14_F19: Hybrid Function 3_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-noMem,10.0,30,11,0.36666666666666664,86816.36363636363
+CEC14_F19: Hybrid Function 3_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSM-noUpd,10.0,30,16,0.5333333333333333,44969.375
+CEC14_F19: Hybrid Function 3_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F19: Hybrid Function 3_10D,ILSMGWO,10.0,30,17,0.5666666666666667,38712.35294117647
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F1: Rotated High Conditioned Elliptic Function_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F20: Hybrid Function 4_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F21: Hybrid Function 5_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F22: Hybrid Function 6_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-lin,1e-08,30,1,0.03333333333333333,1454940.0
+CEC14_F23: Composition Function 1_10D,ILSM-lin,0.1,30,1,0.03333333333333333,1451520.0
+CEC14_F23: Composition Function 1_10D,ILSM-lin,10.0,30,1,0.03333333333333333,1450820.0
+CEC14_F23: Composition Function 1_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F23: Composition Function 1_10D,ILSMGWO,1e-08,30,1,0.03333333333333333,1454360.0
+CEC14_F23: Composition Function 1_10D,ILSMGWO,0.1,30,1,0.03333333333333333,1451620.0
+CEC14_F23: Composition Function 1_10D,ILSMGWO,10.0,30,1,0.03333333333333333,1450940.0
+CEC14_F24: Composition Function 2_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F24: Composition Function 2_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F25: Composition Function 3_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F26: Composition Function 4_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F27: Composition Function 5_10D,ILSMGWO,10.0,30,1,0.03333333333333333,1450890.0
+CEC14_F28: Composition Function 6_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F28: Composition Function 6_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F29: Composition Function 7_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin,10.0,30,1,0.03333333333333333,1451960.0
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSM-noUpd,10.0,30,1,0.03333333333333333,1457200.0
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F2: Rotated Bent Cigar Function_10D,ILSMGWO,10.0,30,1,0.03333333333333333,1451720.0
+CEC14_F30: Composition Function 8_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F30: Composition Function 8_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,GWO,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F3: Rotated Discus Function_10D,ILSMGWO,0.1,30,1,0.03333333333333333,1464330.0
+CEC14_F3: Rotated Discus Function_10D,ILSMGWO,10.0,30,1,0.03333333333333333,1461930.0
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,GWO,10.0,30,7,0.23333333333333334,192774.2857142857
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin,0.1,30,4,0.13333333333333333,337812.5
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin,10.0,30,16,0.5333333333333333,47682.5
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noUpd,0.1,30,1,0.03333333333333333,1459200.0
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSM-noUpd,10.0,30,6,0.2,212336.66666666666
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSMGWO,0.1,30,6,0.2,219293.33333333334
+CEC14_F4: Shifted and Rotated Rosenbrock’s Function_10D,ILSMGWO,10.0,30,16,0.5333333333333333,46275.625
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,GWO,10.0,30,1,0.03333333333333333,1464960.0
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin,10.0,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-lin-noMem,10.0,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSM-noUpd,10.0,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F5: Shifted and Rotated Ackley’s Function_10D,ILSMGWO,10.0,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,GWO,10.0,30,30,1.0,210.0
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin,10.0,30,30,1.0,216.33333333333334
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-lin-noMem,10.0,30,30,1.0,129.33333333333334
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noMem,10.0,30,30,1.0,134.0
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSM-noUpd,10.0,30,30,1.0,194.66666666666666
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F6: Shifted and Rotated Weierstrass Function_10D,ILSMGWO,10.0,30,28,0.9333333333333333,3827.1428571428573
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,GWO,10.0,30,29,0.9666666666666667,5405.517241379311
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin,0.1,30,9,0.3,118211.11111111111
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin,10.0,30,27,0.9,5836.666666666667
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-lin-noMem,10.0,30,16,0.5333333333333333,44043.125
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noMem,10.0,30,16,0.5333333333333333,43986.25
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noUpd,0.1,30,1,0.03333333333333333,1455270.0
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSM-noUpd,10.0,30,23,0.7666666666666667,15813.04347826087
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSMGWO,0.1,30,9,0.3,118443.33333333333
+CEC14_F7: Shifted and Rotated Griewank’s Function_10D,ILSMGWO,10.0,30,28,0.9333333333333333,3836.0714285714284
+CEC14_F8: Shifted Rastrigin’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,GWO,10.0,30,12,0.4,115083.33333333333
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin,10.0,30,2,0.06666666666666667,702595.0
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-lin-noMem,10.0,30,2,0.06666666666666667,701265.0
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noMem,10.0,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSM-noUpd,10.0,30,1,0.03333333333333333,1454000.0
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F8: Shifted Rastrigin’s Function_10D,ILSMGWO,10.0,30,3,0.1,451020.0
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,GWO,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,GWO,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,GWO,10.0,30,7,0.23333333333333334,208018.57142857142
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin,10.0,30,3,0.1,451113.3333333333
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin-noMem,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin-noMem,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-lin-noMem,10.0,30,3,0.1,451300.0
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noMem,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noMem,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noMem,10.0,30,2,0.06666666666666667,700610.0
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noUpd,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noUpd,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSM-noUpd,10.0,30,2,0.06666666666666667,702535.0
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSMGWO,1e-08,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSMGWO,0.1,30,0,0.0,inf
+CEC14_F9: Shifted and Rotated Rastrigin’s Function_10D,ILSMGWO,10.0,30,4,0.13333333333333333,326555.0

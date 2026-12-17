@@ -1,0 +1,122 @@
+{
+  "contenido": "Métricas comparativas ILSMGWO vs GWO (solo estos dos algoritmos)",
+  "algoritmos_aplicados": {
+    "ILSMGWO": {
+      "rol": "objetivo (Target_Algorithm)",
+      "clase": "examples/gwo_budget_sweep.py:96 ILSMGWO",
+      "parametros": {
+        "memory_size_H": 6
+      },
+      "pseudocodigo": "PSEUDOCODIGO.md#ilsmgwo"
+    },
+    "GWO": {
+      "rol": "referencia (Baseline_Algorithm)",
+      "clase": "examples/gwo_budget_sweep.py:179 GWO (kernel src/cmenlab/collections/gwo.py:13)",
+      "parametros": {},
+      "pseudocodigo": "PSEUDOCODIGO.md#gwo"
+    }
+  },
+  "algoritmos_excluidos": {
+    "LNGWO": "corrió en v4 pero no entra en esta comparación; se quitaron sus pruebas y el ranking de 3 algoritmos"
+  },
+  "origen": {
+    "corrida": "examples_output/gwo_budget_sweep_v4",
+    "commit": "2145c998fcd0efb26353ae9b485854f5f8696181",
+    "cambios_sin_commit": false,
+    "paquetes": {
+      "cmenpy": "2026b2",
+      "cmenlab": "2026a0",
+      "opfunu-core": "2026.0",
+      "enoppy-core": "0.1.2.1",
+      "numpy": "2.5.4",
+      "numba": "0.68.1",
+      "pandas": "3.1.2"
+    },
+    "manifiestos_por_suite_sha256": {
+      "eng": "b476624f30cc8961c8821da776571e8b8dfe4812ce2c782d2ac7c5ed114924f5",
+      "cec": "da8c9a7b9b204c599b9e1f2987adf91637f35b7d6b423fbbf896f2bc2289486a",
+      "shifted": "6b861babcac87cf8303b6d3725545ce9ca267f3152e4510376c781f2ddc19284",
+      "math": "c81652afc19a0c6c945686ce115e0371452c53eff316958582e6a98da0302c67"
+    },
+    "recalculado_sin_nuevas_corridas": true
+  },
+  "diseno": {
+    "suites": [
+      "eng",
+      "cec",
+      "shifted",
+      "math"
+    ],
+    "ensayos": 30,
+    "semillas": "1000-1029",
+    "shift_seed": 2027,
+    "nfe_max": 50000,
+    "perfiles_epoch_x_pop": [
+      [
+        10,
+        5000
+      ],
+      [
+        100,
+        500
+      ],
+      [
+        500,
+        100
+      ],
+      [
+        5000,
+        10
+      ],
+      [
+        25,
+        2000
+      ],
+      [
+        2000,
+        25
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1000,
+        50
+      ],
+      [
+        200,
+        250
+      ],
+      [
+        250,
+        200
+      ]
+    ],
+    "bloques": 180,
+    "comparaciones_por_problema": 4440,
+    "problemas_por_suite": {
+      "cec": 1500,
+      "eng": 210,
+      "math": 2070,
+      "shifted": 660
+    }
+  },
+  "metodo": {
+    "prueba": "Wilcoxon rank-sum (Mann-Whitney U) de dos colas, alpha 0.05, sobre runs.csv Final",
+    "funcion": "cmenlab.measures.inference.compute_wilcoxon_test",
+    "holm": "apply_holm_bonferroni por bloque y dimensión del problema, como en el sweep",
+    "signo": "+ ILSMGWO mejor, - GWO mejor, = sin diferencia significativa",
+    "friedman_rank": "recalculado con 2 algoritmos (1 mejor, 2 peor, 1.5 empate)",
+    "verificacion": [
+      "el mismo código reproduce las 8880 pruebas LNGWO guardadas en v4 sin diferencias",
+      "p-values iguales a scipy.stats.mannwhitneyu en 4293 filas finitas"
+    ]
+  },
+  "archivos_sha256": {
+    "ILSMGWO_vs_GWO.xlsx": "649aed7e4caedd52be896b5b9f96abcf0d12d71c74e71bdbeafaa307b27b03c8",
+    "PSEUDOCODIGO.md": "cdc9f9cbb3d7b9387a72f410ec33d08e106450ccb199092ec4aa7bf2c6b22725",
+    "ilsmgwo_vs_gwo_v4.py": "a56815c099d2e3bb95f3089dc545ebe7a50522f0e49eca995300a33cefb1223e"
+  },
+  "script": "ilsmgwo_vs_gwo_v4.py (también en el repo: audit/recalc/ilsmgwo_vs_gwo_v4.py)"
+}

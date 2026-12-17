@@ -1,0 +1,21 @@
+role,model,agent_task,total_tokens,duration_s,output
+citation-curator,sonnet,core refs 18,111324,179.4,citations/citation-log.csv (8 verified/1 mismatch/9 pending)
+adversarial-reviewer-gate0,opus,Gate 0 novelty,145773,740.5,decisions/gate0.md (C1 C3 C4 downgrade; C2 missing; C5 holds as empirical)
+methodological-advisor,opus,Gate 2 checklists,205193,909.0,decisions/methodological.md
+scientific-advisor,opus,Gate 0 close + Gate 1,243333,969.0,decisions/scientific.md claims-register.csv pending.csv (STOP RULE fired)
+algorithm-specialist-s3,sonnet,section 3,160634,237.4,secciones/03_metodo.md
+citation-curator-2,sonnet,second pass + GWO variants,144203,370.4,citations/citation-log.csv (30 verified/1 mismatch/5 pending/1 rejected)
+writer-s4,sonnet,section 4,213471,407.5,secciones/04_diseno.md
+results-analyst-gate3,sonnet,Gate 3 readings,243597,508.1,decisions/gate3_lecturas.md
+writer-s2,sonnet,section 2,119184,98.5,secciones/02_antecedentes.md
+writer-s5-results,sonnet,section 5 results,343498,1115.2,secciones/05_resultados.md
+writer-zoneD,sonnet,5.8 5.9 section 6,171718,234.1,secciones/05 + 06
+prose-editor-02-04,sonnet,Gate 4 sepia,107007,78.8,decisions/prose-0[2-4]*.md (10 edits)
+writer-zoneA,sonnet,title abstract intro declarations,150934,150.7,secciones/00 01 07
+prose-editor-05-06,sonnet,Gate 4 sepia,160097,253.1,decisions/prose-resultados-conclusiones.md
+integrator,sonnet,integration pass,242894,382.2,decisions/integracion.md
+commitment-checker,sonnet,commitment check,109084,125.6,decisions/commitment_check.md (3 reverts)
+adversarial-reviewer-gate6,opus,Gate 6 review,263694,798.7,decisions/review.md (35 findings; reject as is)
+reviser-gate6,sonnet,response to Gate 6,318741,776.5,decisions/respuestas_review.md (21 fixed/7 downgraded/7 answered)
+posteval-cleanup,sonnet,post-evaluation cleanup,96557,97.6,decisions/posteval.md
+commitment-checker-gate6,sonnet,commitment check gate6+posteval,140362,147.7,decisions/commitment_check_gate6.md (1 violation reverted)

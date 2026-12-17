@@ -1,0 +1,59 @@
+{
+ "00_abstract.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": []
+ },
+ "01_introduction.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": []
+ },
+ "02_related_work.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": []
+ },
+ "03_gwo_and_gwoln.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": [
+   "L80: 1.96  …he interior peak dominates ($a_{\\max} = 1.96$ at $E = 50$, $1.99…",
+   "L80: 1.9999  …6$ at $E = 50$, $1.99$ at $E = 100$, $> 1.9999$ for $E \\ge 500$), …",
+   "L89: 1.95  …| 50 | 1.95 | 1.79 | 1.44 | 1.1…",
+   "L89: 1.12  …| 50 | 1.95 | 1.79 | 1.44 | 1.12 | 0.66 | 0.42 | 0.1…",
+   "L90: 1.87  …| 100 | 1.99 | 1.87 | 1.56 | 1.25 | 0.7…",
+   "L91: 1.96  …| 500 | 2.00 | 1.96 | 1.75 | 1.47 | 0.9…"
+  ]
+ },
+ "04_experimental_design.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": [
+   "L19: -35,  …thbf{x}^* = 10\\cdot\\mathbf{1}$ inside $[-35, 35]^D$.…",
+   "L25: -35,  …| Ackley01 | Origin-centered | $[-35, 35]$ | $\\mathbf{0}$…",
+   "L30: -1.28  …e, non-vanishing) | Origin-centered | $[-1.28, 1.28]$ | $\\mathbf{…",
+   "L31: -5.12  …| Rastrigin | Origin-centered | $[-5.12, 5.12]$ | $\\mathbf{…",
+   "L38: -35,  …| ShiftedAckley | Shifted | $[-35, 35]$ | $10\\cdot\\mat…",
+   "L48: -45,  …arch box measured from the optimum is $[-45, 25]^D$. A win or lo…",
+   "L146: 500,000  …}000\\cdot D$, that is 100,000, 300,000, 500,000 and 1,000,000 evalu…"
+  ]
+ },
+ "05_results.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": [
+   "L51: 1e167  …Yang01, whose mean errors are of order $1e167$ and $1e80$  . It a…"
+  ]
+ },
+ "06_discussion.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": []
+ },
+ "07_conclusions.md": {
+  "missing_ids": [],
+  "bad_cites": [],
+  "untraced_numbers": []
+ }
+}

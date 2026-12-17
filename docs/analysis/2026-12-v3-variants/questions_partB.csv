@@ -1,0 +1,6 @@
+algorithm,question,evidence,holds
+I-GWO,Q1,origin net wins larger at 10x5000 than at 5000x10 in 0 of 6 D,False
+I-GWO,Q2,"cells with net wins > 0: shifted 26, cec 26",False
+LNGWO (v2),Q1,origin net wins larger at 10x5000 than at 5000x10 in 6 of 6 D,True
+LNGWO (v2),Q2,"cells with net wins > 0: shifted 2, cec 1",False
+I-GWO,Q3,"I-GWO Q1=False, Q2=False; LNGWO Q1=True, Q2=False",False

@@ -1,0 +1,6 @@
+competitor,wins,ties,losses
+GWO,5,24,1
+ILSM-lin,1,29,0
+ILSM-lin-noMem,6,24,0
+ILSM-noMem,1,27,2
+ILSM-noUpd,0,30,0

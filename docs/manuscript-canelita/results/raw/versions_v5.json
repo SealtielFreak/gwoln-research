@@ -1,0 +1,74 @@
+{
+  "commit": "d69111f8994b60ecef995916fe4848150edcd7dd",
+  "uncommitted_changes": false,
+  "python": "3.13.15",
+  "packages": {
+    "cmenpy": "2026b2",
+    "cmenlab": "2026a0",
+    "opfunu-core": "2026.0",
+    "enoppy-core": "0.1.2.1",
+    "numpy": "2.5.4",
+    "numba": "0.68.1",
+    "pandas": "3.1.2"
+  },
+  "design": {
+    "algorithms": [
+      "ILSM-full",
+      "ILSM-noUpd",
+      "ILSM-noMem",
+      "ILSM-lin",
+      "ILSM-lin-noMem"
+    ],
+    "traced": [
+      "ILSM-full",
+      "ILSM-noUpd",
+      "ILSM-lin"
+    ],
+    "trials": 30,
+    "seeds": "1000-1029",
+    "shift_seed": 2027,
+    "profiles": [
+      [
+        10,
+        5000
+      ],
+      [
+        100,
+        500
+      ],
+      [
+        500,
+        100
+      ],
+      [
+        5000,
+        10
+      ],
+      [
+        25,
+        2000
+      ],
+      [
+        2000,
+        25
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1000,
+        50
+      ],
+      [
+        200,
+        250
+      ],
+      [
+        250,
+        200
+      ]
+    ],
+    "trace": "epoch t = 1..T_eff; M_f after the update; <= 100 epochs, else ~100 evenly spaced"
+  }
+}
